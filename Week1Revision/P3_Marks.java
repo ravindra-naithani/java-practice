@@ -2,8 +2,7 @@ import java.util.*;
 
 public class Main {
     public static void main(String[] args) {
-      int total = 0;
-      int avg = 0;
+      double total = 0;
       int[] marks = {78, 45, 30, 88, 68};
       for(int i=0; i<marks.length; i++){
         total = total + marks[i];
