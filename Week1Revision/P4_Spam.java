@@ -1,0 +1,19 @@
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      int totalSpams = 0;
+      double[] spams = {.2, .75, .9, .4, .5};
+      for(int i=1; i<spams.length; i++){
+        if(spams[i]>=.5){
+          System.out.println(i + " This is a spam email " + spams[i]);
+          totalSpams++;
+        }
+        else {
+          System.out.println(i + " This is a safe email "+ spams[i]);
+        }
+        
+      }
+      System.out.println("Total spams  = " + totalSpams);
+    }
+}
