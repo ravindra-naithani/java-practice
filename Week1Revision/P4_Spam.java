@@ -10,7 +10,7 @@ public class Main {
           totalSpams++;
         }
         else {
-          System.out.println(i + " This is a safe email "+ spams[i]);
+          System.out.println(i+1 + " This is a safe email "+ spams[i]);
         }
         
       }
