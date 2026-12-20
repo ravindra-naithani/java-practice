@@ -1,0 +1,15 @@
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+    double[] bill = {0.0, 0.0, 0.02, 0.0, 0.0, 0.01, 0.0};
+    double total =0.0;
+      for(int i=0; i<bill.length; i++){
+        if(bill[i]>0.0){
+          System.out.println("Alert: Day "+ i + "bill is "+ bill[i]);
+        }
+        total = total + bill[i];
+      }
+      System.out.println("Total Bill of AWS in week= " + total);
+    }
+}
