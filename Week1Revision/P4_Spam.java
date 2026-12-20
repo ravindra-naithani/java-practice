@@ -1,6 +1,6 @@
 import java.util.*;
 
-public class Main {
+public class P4_Spam {
     public static void main(String[] args) {
       int totalSpams = 0;
       double[] spams = {.2, .75, .9, .4, .5};
