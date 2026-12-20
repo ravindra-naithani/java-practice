@@ -1,6 +1,6 @@
 import java.util.*;
 
-public class Main {
+public class P1_Variables {
     public static void main(String[] args) {
       String name = "Ravindra Naithani";
       int age = 36;
