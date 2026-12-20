@@ -1,6 +1,6 @@
 import java.util.*;
 
-public class Main {
+public class P3_Marks {
     public static void main(String[] args) {
       double total = 0;
       int[] marks = {78, 45, 30, 88, 68};
