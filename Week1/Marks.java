@@ -1,6 +1,6 @@
 import java.util.*;
 
-public class Main {
+public class Marks {
     public static void main(String[] args) {
       int[] marks = {72, 35, 90, 28, 55};
       int counter =0;
