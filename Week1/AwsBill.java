@@ -1,6 +1,6 @@
 import java.util.*;
 
-public class Main {
+public class AwsBill {
     public static void main(String[] args) {
     double[] bill = {0.0, 0.0, 0.02, 0.0, 0.0, 0.01, 0.0};
     double total =0.0;
@@ -11,5 +11,10 @@ public class Main {
         total = total + bill[i];
       }
       System.out.println("Total Bill of AWS in week= " + total);
+        if(total == 0){
+          System.out.println("Sab safe hai, Free Tier mein ho.");
+        } else {
+            System.out.println("Zero spend budget email bhejega!");
+        }
     }
 }
