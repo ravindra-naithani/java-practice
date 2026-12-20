@@ -6,7 +6,7 @@ public class AwsBill {
     double total =0.0;
       for(int i=0; i<bill.length; i++){
         if(bill[i]>0.0){
-          System.out.println("Alert: Day "+ i + "bill is "+ bill[i]);
+          System.out.println("Alert: Day "+ i+1 + "bill is "+ bill[i]);
         }
         total = total + bill[i];
       }
