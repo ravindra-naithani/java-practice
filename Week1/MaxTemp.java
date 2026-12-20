@@ -1,6 +1,6 @@
 import java.util.*;
 
-public class Main {
+public class MaxTemp {
     public static void main(String[] args) {
     int[] temp = {18, 21, 16, 24, 19, 22, 20};
     int max = temp[0];
