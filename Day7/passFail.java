@@ -1,6 +1,6 @@
 import java.util.*;
 
-public class Main {
+public class passFail {
 
     static String passFail(int marks){
       if(marks>=33){
@@ -11,12 +11,12 @@ public class Main {
       }
     }
     public static void main(String[] args) {
-     String Student1 = passFail(25);
-     String Student2= passFail(56);
-     String Student3= passFail(34);
-     System.out.println("Result of Student1: " + Student1);
-     System.out.println("Result of Student2: " + Student2);
-     System.out.println("Result of Student3: " + Student3);
+     String student1 = passFail(25);
+     String student2= passFail(56);
+     String student3= passFail(34);
+     System.out.println("Result of Student1: " + student1);
+     System.out.println("Result of Student2: " + student2);
+     System.out.println("Result of Student3: " + student3);
      
     }
     
