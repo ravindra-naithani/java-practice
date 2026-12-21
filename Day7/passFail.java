@@ -1,6 +1,6 @@
 import java.util.*;
 
-public class passFail {
+public class PassFail {
 
     static String passFail(int marks){
       if(marks>=33){
