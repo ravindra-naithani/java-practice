@@ -1,7 +1,7 @@
 import java.util.*;
 import java.util.ArrayList;
 
-public class Main {
+public class KharcheList {
 
     public static void main(String args[]){
      
