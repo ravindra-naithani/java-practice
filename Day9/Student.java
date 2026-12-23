@@ -27,10 +27,13 @@ public class Main {
       Student s2 = new Student();
       s2.name = "Nitin";
       s2.marks = 30;
-      
+
+      Student s3 = new Student();
+      s3.name = "Amit";
+      s3.marks = 33;
       
       System.out.println(s1.name+ ": "+ s1.result());
       System.out.println(s2.name+": "+ s2.result()); 
-     
+      System.out.println(s3.name+ ": "+ s3.result());
      }
 }
