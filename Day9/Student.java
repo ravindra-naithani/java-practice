@@ -1,5 +1,4 @@
 import java.util.*;
-import java.util.ArrayList;
 
 class Student{
   String name;
@@ -12,7 +11,7 @@ class Student{
       
     }
     else{
-      return "true";
+      return "fail";
     }
   }
 }
