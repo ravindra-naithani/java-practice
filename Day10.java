@@ -1,6 +1,6 @@
 import java.util.*;
 
-public class Main {
+public class Day10 {
  static String StudentJson(String name, int marks){
         String q= "\"";
         boolean pass= false;
@@ -21,5 +21,6 @@ public class Main {
       
       System.out.println(StudentJson("Atharv",88));
       System.out.println(StudentJson("Ravi",38));
+      System.out.println(StudentJson("Mohan", 20));
     }
 }
