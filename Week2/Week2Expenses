@@ -1,0 +1,50 @@
+import java.util.ArrayList;
+
+public class import java.util.ArrayList;
+
+public class Week2Expenses{
+
+static double total(ArrayList<Double>list){
+  double tot=0.0;
+  for(int i =0; i<list.size();i++){
+    tot = tot + list.get(i);
+  }
+  return tot;
+}
+
+static double average(ArrayList<Double>list){
+  double tot=0.0;
+  double avg =0.0;
+  for(int i =0; i<list.size();i++){
+    tot = tot + list.get(i);
+  }
+
+  avg = tot/list.size();
+  return avg;
+}
+
+static int countAbove(ArrayList<Double>list, double limit){
+  int count=0;
+  for(int i =0; i<list.size();i++){
+    if(list.get(i)>limit){
+      count++;
+    }
+    
+  }
+  return count;
+  
+}
+
+public static void main(String args[]){
+  ArrayList<Double> list = new ArrayList<Double>();
+  list.add(300.0);
+  list.add(650.0);
+  list.add(200.0);
+  list.add(800.0);
+  list.add(450.0);
+  System.out.println("Total Expenses= "+ total(list));
+  System.out.println("Average Expense= "+ average(list));
+  System.out.println("Total Days where Expenses are greater than 500 = "+ countAbove(list,500)+" days");
+  }
+  
+} 
