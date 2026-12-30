@@ -1,6 +1,6 @@
 import java.util.ArrayList;
 
-public class Main{
+public class Day12{
 
   static String getText(String json){
     String key = "\"text\":\"";
